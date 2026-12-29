@@ -1,61 +1,110 @@
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9n9ndf0hj9q3"><strong>Microsoft Store’dan indir</strong></a> ·
-  <a href="https://hellixir.com/lab/alice-desktop">Yapım hikâyesi</a> ·
+  <a href="https://apps.microsoft.com/detail/9n9ndf0hj9q3"><strong>Microsoft Store’dan ücretsiz indir</strong></a> &nbsp; · &nbsp;
+  <a href="https://hellixir.com/lab/alice-desktop">İlk kullanım rehberi</a> &nbsp; · &nbsp;
   <a href="README.en.md">English</a>
 </p>
 
-[![Alice Desktop • Windows için beta • Sohbet, Kod, Ekip ve Görevler](images/alice-desktop-tr.webp)](https://apps.microsoft.com/detail/9n9ndf0hj9q3)
+<a href="https://apps.microsoft.com/detail/9n9ndf0hj9q3">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/open-tr.webp">
+    <img width="1040" src="images/notch-tr.webp" alt="Alice Desktop Windows betası. Ekranın üst kenarındaki iki göz, imleç yaklaşınca saatli bir çentiğe dönüşüyor. Tıklayınca son sohbet ve sıradaki hatırlatma açılıyor.">
+  </picture>
+</a>
 
-# Alice Desktop · Ekranın üstünde bir çift göz
+# Alice Desktop ile tanış
 
-Alice Desktop, sohbetlerini, kodlama araçlarını ve görevlerini Windows’ta ekranın üst kenarına taşıyan bir yapay zekâ asistanı.
+**Alice Desktop, Windows’ta ekranının üst kenarına yerleşen bir yapay zekâ asistanı.** Çentik kapalıyken yalnızca bir çift göz görürsün. İmleci üzerine getirince çentik genişler. Tıkladığında Alice açılır. Bir soru sorabilir, son konuşmana dönebilir ya da sıradaki görevine bakabilirsin.
 
-Bir işi **Codex**’e verdin, başka bir pencereye geçtin. İş bitti mi, bir onay mı bekliyor, yoksa kullanım sınırına mı takıldı? **Ada**’ya bak. Masadan kalktıysan dönüşte **Sen yokken** satırından görev bildirimlerini ve sonuçlarını açabilirsin.
+Bu çentiğe **Ada** adını verdim. Yukarıdaki örnekte son sohbetim, bir kayıttaki dip sesini nasıl azaltabileceğimle ilgili. Akşam 18.30’da mikrofonu tekrar deneyeceğim. Aradan birkaç saat ve onlarca pencere geçse de ikisini aynı yerde bulabiliyorum.
 
-<p align="center">
-  <img src="images/island.png" width="652" alt="Ada’da örnek bir Codex işinin bekleme saati ve Sen yokken satırı">
-  <br><sub>Örnek kota bildirimi. Sağlayıcı yenilenme saatini bildirirse Alice açıkken bir kez daha dener.</sub>
-</p>
+## İki dakikada ilk deneme
 
-## Bir sorudan çalışan bir projeye
+1. [Alice’i kur](https://apps.microsoft.com/detail/9n9ndf0hj9q3). Açılış rehberinde **Sonra**’yı seç. Bu deneme için yapay zekâ hesabı gerekmiyor.
+2. Ada’daki dişliye tıkla. **Ayarlar → Görevler** bölümüne `2 dakika sonra mola vermeyi hatırlat` yaz.
+3. **Planı önizle** ile saati kontrol et, **Planla**’ya bas ve Alice’i açık bırak. İki dakika sonra ekranın üstüne bak.
 
-| Sohbet | Kod |
+![Çentikten açılan bir başka hatırlatma. Alice mikrofonu tekrar denemeyi ve ilk heceyi kontrol etmeyi hatırlatıyor.](images/notify-tr.webp)
+
+**Nerede kaldığını da hatırla.** Diyelim ki bir kaydın ilk hecesi kesiliyor. **Hafıza**’da “Mikrofonu dene” diye bir not oluştur ve **Takibe al** ile bir saat seç. Sonradan nota “İlk heceyi kontrol et” diye ekle. Vakti geldiğinde Alice sana notun güncel hâlini gösterir. Bildirimi kaçırdıysan **Sen yokken** satırına bak.
+
+**Bir dosya mı bekliyorsun?** Klasör takibini aç. Alice belirlediğin aralıklarla bilgisayarındaki klasörü kontrol eder ve değişiklikleri haber verir.
+
+## Ekranında gördüğünü sor
+
+Ses dosyasını açarken uzun bir hata mesajı çıktı. **Sohbet**’te ataşın yanındaki çerçeve simgesine tıkla, uyarının olduğu alanı seç ve “Bu hata ne demek? Önce neyi kontrol edeyim?” diye sor.
+
+![Sakura görünümündeki Alice, ekranın üstünden açılan Sohbet sekmesinde. Seçilen ekran görüntüsü ve soru ChatGPT’ye gönderilmeyi bekliyor.](images/ask-tr.webp)
+
+Soruyu göndermeden önce görüntüdeki özel bilgileri kontrol et. Gönderdiğinde seçtiğin model soruyu ve ekini birlikte işler. Aynı yerden bir dosya ekleyip mikrofonunun kullanım kılavuzunda giriş ayarının hangi sayfada olduğunu da sorabilirsin.
+
+## Bugün hangi Alice?
+
+[![Uygulamadaki beş görünüm yan yana. Sakura, Obsidyen, Buz IV, Güneş ve Ametist.](images/looks.webp)](images/appearance.webp)
+
+**15 görünüm** arasından birini seç ya da her gün farklı bir Alice’le karşılaş. Çentiği açıp üç boyutlu Alice’i fareyle masaüstüne sürükleyebilirsin. Çentik kapalıyken gözlerin yerine saat veya tarih de gösterebilirsin.
+
+[Windows’ta çentiğin ve görünüm galerisinin tam ekran görüntüsü](images/appearance.webp)
+
+## Hangi yapay zekâyı kullanabilirim?
+
+| Elindeki seçenek | Alice’te nasıl kullanırsın? |
 | --- | --- |
-| [![Seçilen ekran bölgesi ve “Bu hata ne demek?” sorusu](images/chat.png)](images/chat.png) | [![Kod sekmesinde örnek proje ve yerel model seçimi](images/code.png)](images/code.png) |
-| Ekrandaki hata mesajını seç, sorunu yaz ve hangi modele göndereceğine karar ver. | Proje klasörünü seç. Codex, Claude Code veya desteklenen bir yerel modelle çalış. |
+| **ChatGPT ve Claude** | Rehber, ChatGPT için Codex CLI aracını, Claude için Claude Code’u bulmana ve kendi hesabınla giriş yapmana yardımcı olur. |
+| **Gemini** | **Ayarlar → Sağlayıcılar** üzerinden bağlantını kur. |
+| **Bilgisayarındaki modeller** | Ollama veya LM Studio’da çalıştırdığın desteklenen bir modeli bağla. |
+| **Hesap bağlamadan** | Hatırlatmalar, klasör takibi ve kendi notlarınla başlayabilirsin. |
 
-## İş büyüyünce Ekip’i aç
+Alice’i ücretsiz indirebilirsin. Kullanabileceğin özellikler seçtiğin modele ve araca bağlı. Kullandığın hizmetin ücretleri ve kullanım sınırları geçerli. API anahtarıyla yaptığın istekler ayrıca ücretlendirilebilir.
 
-“Tercihler ekranı ekle. Uygulamayı kapatıp açınca seçtiğim tema korunsun.” Böyle bir iş için planı inceleyebilir, her rolün modelini seçebilir ve ajanların kaç tur çalışacağını belirleyebilirsin.
+## Kod yazarken de gözünün önünde
 
-| 01 · Planı incele | 02 · Kaldığın yere dön | 03 · Sonucu kontrol et |
-| --- | --- | --- |
-| [![Ekip görevleri ve model seçimleri](images/plan.png)](images/plan.png) | [![Sürdürmeden önce değişen dosyanın kontrolü](images/resume.png)](images/resume.png) | [![Proje raporunda test sonuçları ve iki değişen dosya](images/report.png)](images/report.png) |
-| Planı onaylayıp başlat. | İlerlemeyi kaydettiysen değişen dosyalara bakıp devam et. | Testleri, değişen dosyaları ve kullanılan turları incele. |
+Uygulamayı her açtığında koyu tema kayboluyor. **Kod** sekmesinde proje klasörünü seçip Claude Code veya Codex’ten önce sorunun kaynağını bulmasını iste. Başka bir pencereye geçince çentikten işin durumunu takip edebilirsin.
 
-*Görsellere tıklayarak büyütebilirsin. Ekranlar Windows betasından ve örnek verilerle yapılan arayüz denemelerinden. Ekip panolarında bir deneme projesi var.*
+![Obsidyen görünümündeki Alice’in Kod sekmesinde Claude Code ve tema klasörü seçili. Dosyaları değiştirmeden hatayı araştırmasını istiyorum.](images/dev-tr.webp)
 
-## İlk deneme için model hesabı gerekmiyor
+Daha büyük bir iş için **Ekip**’i aç. Örneğin tek bir istekle başlayabilirsin.
 
-1. [Microsoft Store’dan Alice Desktop’ı kur](https://apps.microsoft.com/detail/9n9ndf0hj9q3). Ada’yı aç, üç boyutlu Alice’i masaüstüne sürükle.
-2. **Ayarlar → Hafıza**’da bir not oluştur. **Takibe al** ile birkaç dakika sonrası için hatırlatma kur.
-3. Notu değiştir ve Alice’i açık bırak. Zamanı gelince **Sen yokken**’de notun son hâlini gör.
+> Tercihler ekranına açık ve koyu tema ekle. Uygulamayı kapatıp açtığımda seçtiğim tema korunsun. Bunu doğrulayan bir test de yaz.
 
-Hatırlatmalar ve klasör takibi bilgisayarında çalışır. Sohbet ve kodlama için kendi sağlayıcı hesabın, desteklenen bir komut satırı aracı, API anahtarın veya ayrıca kurduğun yerel model gerekir. Sağlayıcının ücretleri ve kullanım sınırları geçerlidir. Alice’i kaldırmadan önce bağladığın kodlama araçlarını **Ayarlar → Ajanlar** bölümünden ayır.
+Planı incele, her role bir model seç ve tur sınırını belirle. Hazır olduğunda **Başlat**’a bas. İlerlemeyi bilgisayarında 30 gün saklamayı seçersen geri döndüğünde Alice değişen dosyaları gösterir.
 
 <details>
-<summary><strong>Alice’in görünümlerine göz at</strong></summary>
+<summary><strong>Örnek projenin planını, kaldığın yere dönüşü ve sonuç raporunu gör</strong></summary>
 
-![Windows masaüstünde kapalı Ada ve ayarlarda Buz IV seçili görünüm galerisi](images/appearance.webp)
+| Planı incele | Değişikliklere bak | Sonucu kontrol et |
+| --- | --- | --- |
+| [![Plan ve model seçimleri](images/plan.png)](images/plan.png) | [![Değişen dosya için onay](images/resume.png)](images/resume.png) | [![Test sonuçları ve proje raporu](images/report.png)](images/report.png) |
+
+Görselleri tıklayarak büyütebilirsin. Plan hazırlanırken de model kullanım hakkın harcanabilir. Kodlama araçları izinleri dâhilinde proje dosyalarını okuyup değiştirebilir. Testleri yalnızca güvendiğin projelerde çalıştır.
 
 </details>
 
-## Masadan kalkınca ne olacak?
+## Sık sorulanlar
 
-Bilgisayarda bıraktığın bir konuya, yalnızca paylaşmayı seçtiğin notlarla evdeki Alice robotundan devam ettiğini düşün. **AliceOS** için üzerinde düşündüğüm fikir bu. Cihazlar arası devam henüz Windows betasında yok.
+**Hangi bilgisayarlarda çalışır?**
 
-[**Alice Desktop’ı neden ekranın üstüne koydum?**](https://hellixir.com/lab/alice-desktop) · [Gizlilik](https://hellixir.com/alice/gizlilik) · [Geri bildirim](https://hellixir.com/lab/iletisim)
+Microsoft Store’daki Windows beta paketi x64 bilgisayarlar için. En az Windows 10 sürüm 2004 (derleme 19041) gerekiyor. Windows 11 x64 de destekleniyor. Ekranında fiziksel çentik olması gerekmiyor.
 
-Bu depo Alice Desktop’ın tanıtımı ve ekran görüntüleri içindir. Kaynak kodu içermez. Windows kurulumu ve güncellemeler [Microsoft Store](https://apps.microsoft.com/detail/9n9ndf0hj9q3) üzerinden gelir.
+**Çentik tarayıcı sekmemin üzerine gelirse?**
 
-**Mustafa Yalçın** · [Hellixir Lab](https://hellixir.com/lab)
+Altta bir pencere varken kapalı veya küçük Ada soluklaşır. Hemen tıklarsan alttaki sekmeye ulaşırsın. İmleci bir an bekletirsen Alice geri gelir.
+
+**Verilerim nerede işleniyor?**
+
+Hatırlatmalar ve klasör takibi bilgisayarında çalışır. Sohbette mesajların, eklerin ve ilgili hafıza notların seçtiğin hizmete iletilebilir. [Gizlilik politikasını oku.](https://hellixir.com/alice/gizlilik)
+
+**Kurulum ve güncellemeler nereden geliyor?**
+
+[Microsoft Store](https://apps.microsoft.com/detail/9n9ndf0hj9q3) üzerinden. Bu depo tanıtım ve ekran görüntüleri içindir. Uygulamanın kaynak kodu kapalıdır. Alice’i kaldırmadan önce bağladığın kodlama araçlarını **Ayarlar → Ajanlar** bölümünden ayır.
+
+## Peki masadan kalkınca?
+
+Akşam evdeki Alice robotunun yanına gidip “Alice, mikrofonu neden tekrar deneyecektik?” diye sorduğunu düşün. “İlk hece kesiliyordu” diyebilmesi için bilgisayarında paylaşmayı seçtiğin tek bir not yeterli olsa nasıl olurdu?
+
+**AliceOS** ile denemek istediğim fikir bu. Cihazlar arasında devam etme özelliği henüz Windows betasında yok.
+
+---
+
+[**Microsoft Store’dan indir**](https://apps.microsoft.com/detail/9n9ndf0hj9q3) &nbsp; · &nbsp; [Hellixir Lab’da ayrıntılı tanıtım](https://hellixir.com/lab/alice-desktop) &nbsp; · &nbsp; [Geri bildirim](https://hellixir.com/lab/iletisim)
+
+<sub>Mustafa Yalçın · Hellixir. Çentik kayıtlarında Alice’in arayüzünü örnek verilerle bir ekran maketi üzerinde gösterdim. Görünüm galerisi Windows betasından, Ekip panoları bir deneme projesinden.</sub>
